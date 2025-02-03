@@ -3,7 +3,7 @@
 repo for the social project for third year
 volunteer management app for Community center beit hanina
 
-## Contributors
+## Developers
 
 - Mohammad Abu Khdier
 
