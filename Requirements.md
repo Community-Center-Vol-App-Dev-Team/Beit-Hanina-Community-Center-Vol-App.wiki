@@ -3,7 +3,7 @@
 - Only Admins can approve of new volunteers and orgnizers.
 - Users can upload documents like IDs.
 - Orgnizers can create new events.
-- send a reminder for event.
+- Send push notifications as a reminder.
 - must support arabic.
 - only admins can access the website volunteers and orgnizers must use the app.
 
