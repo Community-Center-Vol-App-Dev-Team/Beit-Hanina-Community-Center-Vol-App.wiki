@@ -1,7 +1,7 @@
-# Welcome to the Beit-Hanina-Community-Center wiki!
+# Welcome to the Beit-Hanina-Community-Center App wiki!
 
 repo for the social project for third year
-volunteer management app for Community center beit hanina
+volunteer management app for Community center Beit Hanina
 
 ## Developers
 
