@@ -1,1 +1,3 @@
-TODO: add image
+# Image of the usecase digram
+
+![usecase](docs/digrams/image.png)
