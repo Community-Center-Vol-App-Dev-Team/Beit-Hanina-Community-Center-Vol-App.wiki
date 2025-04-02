@@ -2,18 +2,15 @@
 
 | Risk ID | Risk Description | Impact Level (VL, L, M, H, VH) | Probability (%) | Mitigation Plan | Status |
 |---------|------------------|-------------------------------|----------------|-----------------|--------|
-| 1       | Unauthorized access to admin controls | VH                              | 3%            | Implement multi-factor authentication, role-based access controls, and enforce strong password policies with regular rotation. |        |
-| 2       | Data breach exposing personal details of volunteers | H                              | 5%            | Encrypt sensitive data at rest and in transit, implement data minimization practices, and conduct regular security audits. |        |
-| 3       | System downtime during high-volume registration periods | M                               | 12%            | Optimize server performance, implement load balancing, and schedule maintenance during low-usage periods. |        |
-| 4       | Incomplete or inaccurate volunteer applications due to poor form validation | M                               | 15%            | Implement comprehensive input validation, clear error messaging, and save-as-you-go functionality. |        |
-| 5       | Vulnerabilities from outdated dependencies or third-party libraries | H                               | 8%            | Establish a regular dependency update schedule, perform security vulnerability scans, and maintain a software bill of materials. |        |
-| 6       | Delayed incident response due to insufficient monitoring | M                              | 10%            | Implement real-time logging, monitoring alerts, and establish an incident response procedure with designated personnel. |        |
-| 7       | Service disruption affecting active volunteer events and coordination | H                               | 7%            | Implement failover mechanisms, database redundancy, and a communication backup plan for organizers and volunteers. |        |
-| 8       | Non-compliance with data protection regulations (e.g., GDPR) for volunteer information | H                               | 10%            | Regularly review legal compliance, conduct security training, implement data retention policies, and provide transparent privacy notices. |        |
-| 9       | Fraudulent organizations creating fake volunteering opportunities | VH                               | 6%            | Implement rigorous verification process for organizations, allow volunteer reviews, and create a reporting system for suspicious activities. |        |
-| 10       | Approval bottlenecks at the admin level delaying volunteer onboarding | M                               | 20%            | Create an optimized approval workflow with SLAs, implement batch approval capabilities, and auto-approve low-risk applications. |        |
-| 11       | Communication breakdown between organizations and volunteers | M                               | 15%            | Implement automated notifications, reminder systems, and multiple communication channels (email, in-app, SMS). |        |
-| 12       | Inappropriate content or behaviour within the platform | H                               | 5%            | Implement content moderation, clear codes of conduct, and straightforward reporting mechanisms for users. |        |
+| 1       | Unauthorized access due to weak authentication methods | VH                              | 3%            | Implement strong authentication methods such as multi-factor authentication (MFA) and regular security audits. |        |
+| 2       | Data breach due to insecure data storage | H                              | 5%            | Use encryption for data storage and transmission and ensure secure access controls. Regularly update and patch systems. |        |
+| 3       | Information exposure due to insufficient data privacy measures | M                               | 15%            | Implement strict data privacy policies where data is shared on a need-to-know base. |        |
+| 4       | System downtime due to updates or maintenance | H                               | 8%            | Implement redundancy and failover mechanisms, and schedule updates and regular maintenance during off-peak hours. |        |
+| 5       | System downtime during high-volume registration periods | M                               | 12%            | Optimize server performance, implement load balancing, and schedule maintenance during low-usage periods. |        |
+| 6       | Leak of ID details and photo | VH                               | 3%            | Store in a secure image separate from the main database and general access. |        |
+| 7       | Performance issues due to high user load | M                               | 20%            | Optimize application performance, implement load balancing, and conduct regular performance testing. |        |
+| 8       | Loss of data due to insufficient backup procedures | H                               | 7%            | Implement regular data backup procedures, and ensure backups are stored securely and tested for integrity and follow the 321 rule. |        |
+| 9       | Vulnerabilities from outdated dependencies or third-party libraries | H                               | 8%            | Establish a regular dependency update schedule, perform security vulnerability scans, and maintain a software bill of materials. |        |
 
 ## Impact Level:
 - VL: Very Low
