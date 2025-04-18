@@ -42,7 +42,7 @@ The Database Layer uses SQL to store users, events, volunteering hours, and pref
 
 ## Dataflow
 Users interact with the application via the UI, which sends HTTP requests to the backend. The backend processes these requests and interacts with the SQL database to perform required operations. The result is sent back as JSON data for rendering on the frontend.
-
+[ maybe Database diagram will be placed here,not sure]
 All user actions, from volunteering to admin approvals, are stored and synchronized with the database in real-time.
 
 ## Database Design
