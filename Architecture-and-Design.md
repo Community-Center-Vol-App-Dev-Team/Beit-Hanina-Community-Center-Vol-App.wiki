@@ -40,12 +40,13 @@ The Backend manages authentication, business logic, and data exchange. It includ
 ### Database Layer
 The Database Layer uses PostgreSQL to store users, events, volunteering hours, and preferences. It ensures data integrity, supports real-time updates, and keeps user roles, approvals, and settings consistent across the system.
 
-## Dataflow
+## DataFlow
 Users interact with the application, which sends API calls to the backend. The backend processes these calls and interacts with the database as needed. The result is sent back as JSON data for rendering on the frontend. All user actions, from volunteering to admin approvals, are stored and synchronized with the database.
+![DataFlow](https://github.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/blob/add-meeting-description/docs/digrams/detailed_architecture.png?raw=true)
 
 
 ## Database Design
-[Database diagram will be placed here]
+![Database Design](https://github.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/blob/add-meeting-description/docs/digrams/database-design.png?raw=true)
 
 ## Sequence Diagram
 ![sequence diagram for registering](https://github.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/blob/create-diagrams/docs/digrams/user_auth_sequence.png?raw=true)
