@@ -42,11 +42,9 @@ The Database Layer uses PostgreSQL to store users, events, volunteering hours, a
 
 ## DataFlow
 Users interact with the application, which sends API calls to the backend. The backend processes these calls and interacts with the database as needed. The result is sent back as JSON data for rendering on the frontend. All user actions, from volunteering to admin approvals, are stored and synchronized with the database.
-![DataFlow](https://raw.githubusercontent.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/add-meeting-description/docs/digrams/detailed_architecture.png)
 
 
 ## Database Design
-![Database Design](https://raw.githubusercontent.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/add-meeting-description/docs/digrams/database-design.png)
 
 
 ## Sequence Diagram
