@@ -27,7 +27,6 @@ The Application layer is developed using React, JavaScript, HTML, and CSS, provi
 - **Approval Dashboard**: Approve or reject volunteers and organizer-submitted events.  
 - **System Overview Panel**: Monitor all events, users, and activity across the platform.
 
-All interfaces support language switching (Arabic/English), light/dark theme toggle, and an info button with details about the app and community center.
 
 ### Backend Layer
 The Backend manages authentication, business logic, and data exchange. It includes modules for role-based login (Volunteer, Organizer, Admin), password security, and session control.
@@ -38,15 +37,14 @@ The Backend manages authentication, business logic, and data exchange. It includ
 - Communication with the frontend is done via JSON over HTTP, ensuring secure and efficient data flow.
 
 ### Database Layer
-The Database Layer uses SQL to store users, events, volunteering hours, and preferences. It ensures data integrity, supports real-time updates, and keeps user roles, approvals, and settings consistent across the system.
+The Database Layer uses PostgreSQL to store users, events, volunteering hours, and preferences. It ensures data integrity, supports real-time updates, and keeps user roles, approvals, and settings consistent across the system.
 
 ## Dataflow
-Users interact with the application via the UI, which sends HTTP requests to the backend. The backend processes these requests and interacts with the SQL database to perform required operations. The result is sent back as JSON data for rendering on the frontend.
-[ maybe Database diagram will be placed here,not sure]
-All user actions, from volunteering to admin approvals, are stored and synchronized with the database in real-time.
+Users interact with the application, which sends API calls to the backend. The backend processes these calls and interacts with the database as needed. The result is sent back as JSON data for rendering on the frontend. All user actions, from volunteering to admin approvals, are stored and synchronized with the database.
+
 
 ## Database Design
 [Database diagram will be placed here]
 
 ## Sequence Diagram
-[Sequence diagram will be placed here]
+![sequnce diagram for registering](https://github.com/yourusername/yourrepo/blob/create-diagrams/docs/digrams/user_auth_sequence.drawio) 
