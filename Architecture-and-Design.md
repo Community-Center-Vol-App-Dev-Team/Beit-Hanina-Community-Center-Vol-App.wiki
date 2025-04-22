@@ -48,4 +48,4 @@ Users interact with the application, which sends API calls to the backend. The b
 [Database diagram will be placed here]
 
 ## Sequence Diagram
-![sequnce diagram for registering](https://github.com/yourusername/yourrepo/blob/create-diagrams/docs/digrams/user_auth_sequence.drawio) 
+![sequence diagram for registering](https://github.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/blob/create-diagrams/docs/digrams/user_auth_sequence.png?raw=true)
