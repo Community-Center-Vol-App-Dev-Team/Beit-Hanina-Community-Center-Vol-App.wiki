@@ -20,7 +20,8 @@ The Application layer is developed using React, JavaScript, HTML, and CSS, provi
 - **Account Settings Module**: Change password, sign out.
 
 #### Organizer Interface
-- **Event Creation Module**: Create events with title, time, required skills, and description.  
+- **Event Creation Module**: Create events with title, time, required skills, and description.
+- **Volunteer Approval Module: Approve or reject volunteer applications for events.  
 - **Volunteer History Module**: View previous participants and their hours.
 
 #### Admin Interface
