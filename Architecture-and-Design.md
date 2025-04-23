@@ -48,4 +48,4 @@ Users interact with the application, which sends API calls to the backend. The b
 
 
 ## Sequence Diagram
-![sequence diagram for registering](https://github.com/mohammadabk2/Beit-Hanina-Community-Center-Vol-App/blob/create-diagrams/docs/digrams/user_auth_sequence.png?raw=true)
+![sequence diagram for registering](https://github.com/Community-Center-Vol-App-Dev-Team/Beit-Hanina-Community-Center-Vol-App/blob/main/docs/digrams/dataFlow.png)
