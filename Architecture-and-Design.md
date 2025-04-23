@@ -45,7 +45,7 @@ Users interact with the application, which sends API calls to the backend. The b
 
 
 ## Database Design
+![DataBase Diagram](https://github.com/Community-Center-Vol-App-Dev-Team/Beit-Hanina-Community-Center-Vol-App/blob/main/docs/digrams/database-digram.png)
 
-
-## Sequence Diagram
-![sequence diagram for registering](https://github.com/Community-Center-Vol-App-Dev-Team/Beit-Hanina-Community-Center-Vol-App/blob/main/docs/digrams/dataFlow.png)
+## DataFlow Diagram
+![DataFlow diagram for registering](https://github.com/Community-Center-Vol-App-Dev-Team/Beit-Hanina-Community-Center-Vol-App/blob/main/docs/digrams/dataFlow.png)
