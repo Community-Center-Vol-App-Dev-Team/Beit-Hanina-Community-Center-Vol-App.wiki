@@ -50,3 +50,6 @@ Users interact with the application, which sends API calls to the backend. The b
 
 ## DataFlow Diagram
 ![DataFlow diagram for registering](https://github.com/Community-Center-Vol-App-Dev-Team/Beit-Hanina-Community-Center-Vol-App/blob/main/docs/digrams/dataFlow.png)
+
+## Sequence diagram for registering a new volunteer:
+![Sequence diagram for registering](https://github.com/Community-Center-Vol-App-Dev-Team/Beit-Hanina-Community-Center-Vol-App/blob/main/docs/digrams/h3/user_auth_sequence.png)
